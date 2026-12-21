@@ -156,7 +156,7 @@ for c in cat_names:
         if rng.random() < 0.10:
             t += " order #ORD%06d" % int(rng.integers(1, N_ORD + 1))
         if rng.random() < 0.05:
-            t += " https://help.example.com/t/%d" % int(rng.integers(1000, 9999))
+            t += " https://example.com" % int(rng.integers(1000, 9999))
         if rng.random() < 0.05:
             t += " @support #worstservice"
         rows.append((f"T{tid:04d}", f"ORD{int(rng.integers(1, N_ORD + 1)):06d}", t, c))
@@ -168,3 +168,4 @@ tk.to_csv(os.path.join(OUT, "tickets.csv"), index=False)
 # ----------------------------------------------------------------- policies
 POLICIES = """# Care Policy Handbook
 
+## P01 - Late Delivery Compensation
