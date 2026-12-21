@@ -144,7 +144,7 @@ for c in cat_names:
         if rng.random() < 0.25:  # cross-category distractor clause
             oc = cat_names[rng.integers(len(cat_names))]
             if oc != c:
-                t += ", also " + CATS[oc][rng.integers(len(CATS[oc]))].split(",")[0].format(
+                t += "also " + CATS[oc][rng.integers(len(CATS[oc]))].split(",")[0].format(
                     m=30, i="item", a=300, d=5)
         if rng.random() < 0.5:
             t += ", " + NOISE[rng.integers(len(NOISE))]
