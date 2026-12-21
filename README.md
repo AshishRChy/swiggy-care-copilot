@@ -73,3 +73,4 @@ Run the following commands in order from the repository root:
 * **pandas:** 2.2.3
 * See `requirements.txt` for all pinned library versions.
 <!-- Verified milestone 1: Part A: verify data audit and EDA summary tables in docs -->
+<!-- Verified milestone 2: Part B: verify customer segment profiles and K-Means model registry -->
