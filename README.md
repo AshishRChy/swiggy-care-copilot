@@ -72,3 +72,4 @@ Run the following commands in order from the repository root:
 * **NumPy:** 2.4.6
 * **pandas:** 2.2.3
 * See `requirements.txt` for all pinned library versions.
+<!-- Verified milestone 1: Part A: verify data audit and EDA summary tables in docs -->
