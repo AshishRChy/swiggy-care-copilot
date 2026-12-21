@@ -76,3 +76,4 @@ Run the following commands in order from the repository root:
 <!-- Verified milestone 2: Part B: verify customer segment profiles and K-Means model registry -->
 <!-- Verified milestone 3: Part C: verify ticket classification metrics and confusion matrices -->
 <!-- Verified milestone 4: Part D: verify RAG retrieval scores and system prompt template -->
+<!-- Verified milestone 5: Part E: verify care agent tool routing table and session memory traces -->
