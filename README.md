@@ -21,14 +21,14 @@ An end-to-end, local-first customer support system for food-delivery operations.
 
 ## How to reproduce
 Run the following commands in order from the repository root:
-1. `python src/generate_data.py` — Generates `data/raw/orders.csv`, `data/raw/tickets.csv`, and `data/raw/policies.md`.
-2. `python src/data.py` — Audits raw orders and produces `data/processed/orders_clean.csv`, `docs/data_audit.md`, and `docs/eda_findings.md`.
-3. `python src/features.py` — Engineers features and writes `data/processed/orders_features.csv`.
-4. `python src/segments.py` — Clusters customers and writes `data/processed/orders_model.csv`, `data/processed/customer_segments.csv`, and `models/segmenter.pkl`.
-5. `python src/train.py` — Trains, tunes, evaluates, and saves `models/model_v1.pkl`, `models/model_v2.pkl`, and `docs/modelling_report.md`.
-6. `python src/text.py` — Trains ticket classifiers, saves `models/ticket_tfidf_v1.pkl` and `models/ticket_mlp_v1.pt`, and writes `docs/text_report.md`.
-7. `python src/rag.py` — Builds policy embeddings, evaluates retrieval, and writes `docs/rag_report.md`.
-8. `python src/agent.py` — Runs validation and scenario traces and writes `docs/agent_report.md`.
+1. `PYTHONPATH=. python src/generate_data.py` — Generates `data/raw/orders.csv`, `data/raw/tickets.csv`, and `data/raw/policies.md`.
+2. `PYTHONPATH=. python src/data.py` — Audits raw orders and produces `data/processed/orders_clean.csv`, `docs/data_audit.md`, and `docs/eda_findings.md`.
+3. `PYTHONPATH=. python src/features.py` — Engineers features and writes `data/processed/orders_features.csv`.
+4. `PYTHONPATH=. python src/segments.py` — Clusters customers and writes `data/processed/orders_model.csv`, `data/processed/customer_segments.csv`, and `models/segmenter.pkl`.
+5. `PYTHONPATH=. python src/train.py` — Trains, tunes, evaluates, and saves `models/model_v1.pkl`, `models/model_v2.pkl`, and `docs/modelling_report.md`.
+6. `PYTHONPATH=. python src/text.py` — Trains ticket classifiers, saves `models/ticket_tfidf_v1.pkl` and `models/ticket_mlp_v1.pt`, and writes `docs/text_report.md`.
+7. `PYTHONPATH=. python src/rag.py` — Builds policy embeddings, evaluates retrieval, and writes `docs/rag_report.md`.
+8. `PYTHONPATH=. python src/agent.py` — Runs validation and scenario traces and writes `docs/agent_report.md`.
 9. `uvicorn app:app --host 127.0.0.1 --port 8000` — Starts the local API server.
 
 ## Repository layout
@@ -68,4 +68,7 @@ Run the following commands in order from the repository root:
 ```
 
 ## Versions used
-* See `requirements.txt` for the exact pinned package versions used across this repository.
+* **Python:** 3.13.18
+* **NumPy:** 2.4.6
+* **pandas:** 2.2.3
+* See `requirements.txt` for all pinned library versions.
