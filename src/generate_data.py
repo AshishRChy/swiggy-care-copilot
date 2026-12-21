@@ -166,6 +166,6 @@ tk = tk.sample(frac=1, random_state=SEED).reset_index(drop=True)
 tk.to_csv(os.path.join(OUT, "tickets.csv"), index=False)
 
 # ----------------------------------------------------------------- policies
-POLICIES = """# Care Policy Handbook
+POLICIES = "''"# Care Policy Handbook
 
 ## P01 - Late Delivery Compensation
