@@ -74,3 +74,4 @@ Run the following commands in order from the repository root:
 * See `requirements.txt` for all pinned library versions.
 <!-- Verified milestone 1: Part A: verify data audit and EDA summary tables in docs -->
 <!-- Verified milestone 2: Part B: verify customer segment profiles and K-Means model registry -->
+<!-- Verified milestone 3: Part C: verify ticket classification metrics and confusion matrices -->
